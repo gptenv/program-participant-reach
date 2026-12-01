@@ -1,0 +1,61 @@
+{
+  "request": {
+    "events": [
+      {
+        "id": "E1",
+        "program": "art"
+      },
+      {
+        "id": "E2",
+        "program": "art"
+      },
+      {
+        "id": "E3",
+        "program": "music"
+      }
+    ],
+    "attendance": [
+      {
+        "event": "E1",
+        "participant": "A"
+      },
+      {
+        "event": "E1",
+        "participant": "A"
+      },
+      {
+        "event": "E2",
+        "participant": "A"
+      },
+      {
+        "event": "E3",
+        "participant": "A"
+      },
+      {
+        "event": "E3",
+        "participant": "B"
+      }
+    ]
+  },
+  "result": {
+    "unique_participants": 2,
+    "multi_program_participants": 1,
+    "unique_visits": 4,
+    "duplicate_records": 1,
+    "unknown_records": [],
+    "programs": [
+      {
+        "id": "art",
+        "unique_participants": 1,
+        "repeat_participants": 1,
+        "visits": 2
+      },
+      {
+        "id": "music",
+        "unique_participants": 2,
+        "repeat_participants": 0,
+        "visits": 2
+      }
+    ]
+  }
+}
